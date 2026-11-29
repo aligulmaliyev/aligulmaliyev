@@ -49,9 +49,9 @@ const ali = {
   role: "Lead Frontend Engineer @ ABB",
   location: "Baku, Azerbaijan",
   frontend: ["React", "Next.js", "TypeScript", "Tailwind CSS", "Vite", "Zustand", "React Router"],
-  backend: ["Java", "Spring Boot", "NestJS", "Camunda", "Microservices"],
-  delivery: ["ArgoCD", "Snyk"],
-  ai: ["Claude", "LiveKit"],
+  backend: ["Java", "Spring Boot", "NestJS", "Python", "FastAPI", "PostgreSQL", "Camunda", "Microservices"],
+  delivery: ["Docker", "GitHub Actions", "ArgoCD", "Snyk"],
+  ai: ["Gemini API", "LLM structured output", "RAG", "TTS / STT", "image & video generation", "LiveKit", "Claude"],
   building: ["kampus.az", "real-time AI voice avatar"],
   openTo: ["relocation"],
 } satisfies Engineer;
@@ -66,6 +66,7 @@ const ali = {
 | | |
 |---|---|
 | **[kampus.az](https://kampus.az)** | Management SaaS for private tutors and tutoring centers — question bank, online exams with proctoring, homework, schedule, attendance and a parent portal. |
+| **[Zoetale](https://github.com/aligulmaliyev/zoetale)** | Open-source AI video studio (archived): topic → script → storyboard → voiceover → animation → render, with human approval at every stage. FastAPI, Next.js, Gemini, Veo. |
 | **AI voice avatar** | A real-time AI voice avatar for banking customer guidance, built on LiveKit. |
 
 </details>
