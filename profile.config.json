@@ -1,29 +1,29 @@
 {
   "name": "",
   "role": "Lead Frontend Engineer @ ABB",
-  "location": "Baku, Azerbaijan",
-  "tagline": "React & TypeScript first · Java/Spring when needed · ships products with Claude",
+  "location": "Baku → relocating to Prague / EU",
+  "tagline": "Senior Frontend · React & TypeScript · AI-powered products",
   "prompt": "claude \"introduce yourself to whoever's reading\"",
   "facts": [
     {
-      "key": "building",
-      "value": "kampus.az — management SaaS for tutors & tutoring centers"
+      "key": "focus",
+      "value": "AI-powered products — LLM apps, RAG, voice & video"
     },
     {
       "key": "frontend",
-      "value": "React · Next.js · TypeScript · Tailwind CSS · Vite · Zustand"
+      "value": "React · Next.js · TypeScript · Module Federation · Tailwind"
     },
     {
       "key": "backend",
-      "value": "Java · Spring Boot · NestJS · Camunda"
+      "value": "Python · FastAPI · NestJS · Java · Spring Boot · PostgreSQL"
     },
     {
       "key": "ai",
-      "value": "Claude · LiveKit"
+      "value": "Gemini · Claude · RAG · STT/TTS · LiveKit"
     },
     {
       "key": "open to",
-      "value": "relocation"
+      "value": "relocation — Czechia / EU"
     }
   ],
   "timezone": "Asia/Baku",
